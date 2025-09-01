@@ -14,10 +14,8 @@ This repo builds a knowledge graph from a discipline taxonomy (GraphML) and raw 
 * [Vocabulary Build](#vocabulary-build)
 * [LLM Extraction (single + batch)](#llm-extraction-single--batch)
 * [Inputs & Outputs](#inputs--outputs)
-* [Neo4j Load](#neo4j-load)
 * [Scoring & Validation Rules](#scoring--validation-rules)
 * [Multi-Membership](#multi-membership)
-* [Troubleshooting](#troubleshooting)
 * [Tuning & Options](#tuning--options)
 
 ---
@@ -67,8 +65,6 @@ src/
   validator.py            # hierarchy/type validation & scoring
   extract_one.py          # run one profile → accepted/review rows
   extract_batch.py        # run a batch (json/jsonl) → append outputs/*
-  validate_inputs.py      # optional input sanity checker
-  neo4j_loader.py         # load taxonomy + people into Neo4j
 ```
 
 ---
@@ -264,24 +260,6 @@ python -m src.extract_batch --fresh data/raw/50_profiles_all.json
 ## Multi-Membership
 
 A person may belong to multiple Disciplines, SubDisciplines, and Specializations. There’s no limit. The loader creates one `BELONGS_TO` edge per accepted label.
-
----
-
-## Troubleshooting
-
-**Circular import in `llm_client.py`**
-
-* Ensure the file doesn’t import itself. Use the provided `src/llm_client.py`.
-
-**GraphML parse errors**
-
-* Ensure the file is proper XML (`<?xml ...?>` header).
-* Save a repaired version as `data/taxonomy/Taxonomy_of_Disciplines.repaired.graphml`.
-* Re-run `build_vocab`.
-
-**Many items in review**
-
-* Your text might not reference the right terms. Consider raising the LLM prefilter cap in `src/prompt.py` (`MAX_PER_LIST`), or lower the threshold (not recommended), or improve bios.
 
 ---
 
