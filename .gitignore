@@ -1,0 +1,22 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Ignore environment variable files
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore outputs and data (optional, remove if you want to track these)
+

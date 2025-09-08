@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "n111",
+    "name": "Accounting",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n197",
+    "name": "Accounting Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n198",
+    "name": "Administrative Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n199",
+    "name": "Admiralty",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n141",
+    "name": "Adult and Continuing Education",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n112",
+    "name": "Advertising and Promotion Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n179",
+    "name": "Aerospace Engineering",
+    "parent_discipline_id": "n17"
+  },
+  {
+    "id": "n79",
+    "name": "African Languages and Societies",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n80",
+    "name": "Africana Studies",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n200",
+    "name": "Agency",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n113",
+    "name": "Agribusiness",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n338",
+    "name": "Agricultural and Resource Economics",
+    "parent_discipline_id": "n53"
+  },
+  {
+    "id": "n245",
+    "name": "Agriculture",
+    "parent_discipline_id": "n23"
+  },
+  {
+    "id": "n201",
+    "name": "Agriculture Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n202",
+    "name": "Air and Space Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n256",
+    "name": "Alternative and Complementary Medicine",
+    "parent_discipline_id": "n27"
+  },
+  {
+    "id": "n81",
+    "name": "American Studies",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n257",
+    "name": "Analytical, Diagnostic and Therapeutic Techniques and Equipment",
+    "parent_discipline_id": "n27"
+  },
+  {
+    "id": "n258",
+    "name": "Anatomy",
+    "parent_discipline_id": "n34"
+  },
+  {
+    "id": "n203",
+    "name": "Animal Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n246",
+    "name": "Animal Sciences",
+    "parent_discipline_id": "n23"
+  },
+  {
+    "id": "n339",
+    "name": "Animal Studies",
+    "parent_discipline_id": "n53"
+  },
+  {
+    "id": "n340",
+    "name": "Anthropology",
+    "parent_discipline_id": "n53"
+  },
+  {
+    "id": "n204",
+    "name": "Antitrust and Trade Regulation",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n82",
+    "name": "Appalachian Studies",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n301",
+    "name": "Applied Mathematics",
+    "parent_discipline_id": "n44"
+  },
+  {
+    "id": "n83",
+    "name": "Arabic Language and Literature",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n84",
+    "name": "Arabic Studies",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n68",
+    "name": "Architectural Engineering",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n69",
+    "name": "Architectural History and Criticism",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n70",
+    "name": "Architectural Technology",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n85",
+    "name": "Art and Design",
+    "parent_discipline_id": "n1"
+  },
+  {
+    "id": "n142",
+    "name": "Art Education",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n114",
+    "name": "Arts Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n102",
+    "name": "Asian Art and Architecture",
+    "parent_discipline_id": "n7"
+  },
+  {
+    "id": "n305",
+    "name": "Astrophysics and Astronomy",
+    "parent_discipline_id": "n45"
+  },
+  {
+    "id": "n180",
+    "name": "Automotive Engineering",
+    "parent_discipline_id": "n17"
+  },
+  {
+    "id": "n181",
+    "name": "Aviation",
+    "parent_discipline_id": "n17"
+  },
+  {
+    "id": "n205",
+    "name": "Banking and Finance Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n206",
+    "name": "Bankruptcy Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n143",
+    "name": "Bilingual, Multilingual, and Multicultural Education",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n247",
+    "name": "Biochemistry, Biophysics, and Structural Biology",
+    "parent_discipline_id": "n23"
+  },
+  {
+    "id": "n248",
+    "name": "Biodiversity",
+    "parent_discipline_id": "n24"
+  },
+  {
+    "id": "n259",
+    "name": "Bioethics and Medical Ethics",
+    "parent_discipline_id": "n34"
+  },
+  {
+    "id": "n249",
+    "name": "Bioinformatics",
+    "parent_discipline_id": "n24"
+  },
+  {
+    "id": "n250",
+    "name": "Biology",
+    "parent_discipline_id": "n24"
+  },
+  {
+    "id": "n182",
+    "name": "Biomedical Engineering and Bioengineering",
+    "parent_discipline_id": "n17"
+  },
+  {
+    "id": "n260",
+    "name": "Biomedical Informatics",
+    "parent_discipline_id": "n34"
+  },
+  {
+    "id": "n183",
+    "name": "Bioresource and Agricultural Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n115",
+    "name": "Business Administration, Management, and Operations",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n116",
+    "name": "Business Analytics",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n117",
+    "name": "Business and Corporate Communications",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n118",
+    "name": "Business Intelligence",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n119",
+    "name": "Business Law, Public Responsibility, and Ethics",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n207",
+    "name": "Business Organizations Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n184",
+    "name": "Chemical Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n261",
+    "name": "Chemicals and Drugs",
+    "parent_discipline_id": "n34"
+  },
+  {
+    "id": "n308",
+    "name": "Chemistry",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n185",
+    "name": "Civil and Environmental Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n208",
+    "name": "Civil Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n209",
+    "name": "Civil Procedure",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n210",
+    "name": "Civil Rights and Discrimination",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n322",
+    "name": "Climate",
+    "parent_discipline_id": "n48"
+  },
+  {
+    "id": "n341",
+    "name": "Cognitive Science",
+    "parent_discipline_id": "n53"
+  },
+  {
+    "id": "n211",
+    "name": "Commercial Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n212",
+    "name": "Common Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n342",
+    "name": "Communication",
+    "parent_discipline_id": "n53"
+  },
+  {
+    "id": "n270",
+    "name": "Communication Sciences and Disorders",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n213",
+    "name": "Communications Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n144",
+    "name": "Community College Leadership",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n214",
+    "name": "Comparative and Foreign Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n186",
+    "name": "Computational Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n187",
+    "name": "Computer Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n215",
+    "name": "Computer Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n309",
+    "name": "Computer Sciences",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n216",
+    "name": "Conflict of Laws",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n217",
+    "name": "Constitutional Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n71",
+    "name": "Construction Engineering",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n218",
+    "name": "Construction Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n219",
+    "name": "Consumer Protection Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n103",
+    "name": "Contemporary Art",
+    "parent_discipline_id": "n7"
+  },
+  {
+    "id": "n220",
+    "name": "Contracts",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n120",
+    "name": "Corporate Finance",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n356",
+    "name": "Counseling",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n221",
+    "name": "Courts",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n222",
+    "name": "Criminal Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n223",
+    "name": "Criminal Procedure",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n224",
+    "name": "Cultural Heritage Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n72",
+    "name": "Cultural Resource Management and Policy Analysis",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n145",
+    "name": "Curriculum and Instruction",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n146",
+    "name": "Curriculum and Social Inquiry",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n310",
+    "name": "Data Science",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n271",
+    "name": "Dentistry",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n357",
+    "name": "Development Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n272",
+    "name": "Dietetics and Clinical Nutrition",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n274",
+    "name": "Digestive System Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n147",
+    "name": "Disability and Equity in Education",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n225",
+    "name": "Disability Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n358",
+    "name": "Disability Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n226",
+    "name": "Disaster Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n275",
+    "name": "Disease Modeling",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n273",
+    "name": "Diseases",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n276",
+    "name": "Disorders of Environmental Origin",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n227",
+    "name": "Dispute Resolution and Arbitration",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n121",
+    "name": "E-Commerce",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n148",
+    "name": "Early Childhood Education",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n311",
+    "name": "Earth Sciences",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n372",
+    "name": "Economic Policy",
+    "parent_discipline_id": "n57"
+  },
+  {
+    "id": "n359",
+    "name": "Economics",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n149",
+    "name": "Education Economics",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n228",
+    "name": "Education Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n373",
+    "name": "Education Policy",
+    "parent_discipline_id": "n57"
+  },
+  {
+    "id": "n150",
+    "name": "Educational Administration and Supervision",
+    "parent_discipline_id": "n10"
+  },
+  {
+    "id": "n155",
+    "name": "Educational Assessment, Evaluation, and Research",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n156",
+    "name": "Educational Leadership",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n157",
+    "name": "Educational Methods",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n158",
+    "name": "Educational Psychology",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n159",
+    "name": "Educational Technology",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n229",
+    "name": "Elder Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n230",
+    "name": "Election Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n188",
+    "name": "Electrical and Computer Engineering",
+    "parent_discipline_id": "n18"
+  },
+  {
+    "id": "n160",
+    "name": "Elementary Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n171",
+    "name": "Elementary Education and Teaching",
+    "parent_discipline_id": "n13"
+  },
+  {
+    "id": "n374",
+    "name": "Emergency and",
+    "parent_discipline_id": "n57"
+  },
+  {
+    "id": "n277",
+    "name": "Endocrine System Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n231",
+    "name": "Energy and Utilities Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n375",
+    "name": "Energy Policy",
+    "parent_discipline_id": "n58"
+  },
+  {
+    "id": "n232",
+    "name": "Entertainment, Arts, and Sports Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n122",
+    "name": "Entrepreneurial and Small Business Operations",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n376",
+    "name": "Environmental",
+    "parent_discipline_id": "n58"
+  },
+  {
+    "id": "n73",
+    "name": "Environmental Design",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n233",
+    "name": "Environmental Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n312",
+    "name": "Environmental Monitoring",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n360",
+    "name": "Environmental Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n234",
+    "name": "Estates and Trusts",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n90",
+    "name": "European Languages and Societies",
+    "parent_discipline_id": "n3"
+  },
+  {
+    "id": "n235",
+    "name": "European Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n236",
+    "name": "Evidence",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n278",
+    "name": "Eye Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n161",
+    "name": "Family and Consumer Sciences",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n237",
+    "name": "Family Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n123",
+    "name": "Fashion Business",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n279",
+    "name": "Female Urogenital Diseases and Pregnancy Complications",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n91",
+    "name": "Feminist, Gender, and Sexuality Studies",
+    "parent_discipline_id": "n3"
+  },
+  {
+    "id": "n94",
+    "name": "Film and Media Studies",
+    "parent_discipline_id": "n4"
+  },
+  {
+    "id": "n124",
+    "name": "Finance and Financial Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n95",
+    "name": "Fine Arts",
+    "parent_discipline_id": "n4"
+  },
+  {
+    "id": "n377",
+    "name": "Fire Science and",
+    "parent_discipline_id": "n59"
+  },
+  {
+    "id": "n238",
+    "name": "First Amendment",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n239",
+    "name": "Food and Drug Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n361",
+    "name": "Food Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n240",
+    "name": "Fourteenth Amendment",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n241",
+    "name": "Fourth Amendment",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n96",
+    "name": "French and Francophone Language and Literature",
+    "parent_discipline_id": "n4"
+  },
+  {
+    "id": "n97",
+    "name": "French Linguistics",
+    "parent_discipline_id": "n5"
+  },
+  {
+    "id": "n323",
+    "name": "Fresh",
+    "parent_discipline_id": "n48"
+  },
+  {
+    "id": "n242",
+    "name": "Gaming Law",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n362",
+    "name": "Geography",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n99",
+    "name": "German Language and Literature",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n162",
+    "name": "Gifted Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n243",
+    "name": "Government Contracts",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n343",
+    "name": "Graphic Communications",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n163",
+    "name": "Health and Physical Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n344",
+    "name": "Health Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n244",
+    "name": "Health Law and Policy",
+    "parent_discipline_id": "n22"
+  },
+  {
+    "id": "n378",
+    "name": "Health Policy",
+    "parent_discipline_id": "n60"
+  },
+  {
+    "id": "n363",
+    "name": "Health Sciences and Medical",
+    "parent_discipline_id": "n55"
+  },
+  {
+    "id": "n280",
+    "name": "Hemic and Lymphatic Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n164",
+    "name": "Higher Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n151",
+    "name": "Higher Education Administration",
+    "parent_discipline_id": "n11"
+  },
+  {
+    "id": "n172",
+    "name": "Higher Education and Teaching",
+    "parent_discipline_id": "n13"
+  },
+  {
+    "id": "n74",
+    "name": "Historic Preservation and Conservation",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n100",
+    "name": "History",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n101",
+    "name": "History of Art, Architecture, and Archaeology",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n125",
+    "name": "Hospitality Administration and Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n126",
+    "name": "Human Resources Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n165",
+    "name": "Humane Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n281",
+    "name": "Immune System Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n166",
+    "name": "Indigenous Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n189",
+    "name": "Industrial",
+    "parent_discipline_id": "n17"
+  },
+  {
+    "id": "n364",
+    "name": "Information Literacy",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n379",
+    "name": "Infrastructure",
+    "parent_discipline_id": "n60"
+  },
+  {
+    "id": "n262",
+    "name": "Inorganic Chemicals",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n326",
+    "name": "Institutional and Historical",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n167",
+    "name": "Instructional Media Design",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n127",
+    "name": "Insurance",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n75",
+    "name": "Interior Architecture",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n168",
+    "name": "International and Comparative Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n345",
+    "name": "International and Intercultural Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n128",
+    "name": "International Business",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n346",
+    "name": "Interpersonal and Small Group Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n107",
+    "name": "Italian Language and Literature",
+    "parent_discipline_id": "n8"
+  },
+  {
+    "id": "n347",
+    "name": "Journalism Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n173",
+    "name": "Junior High, Intermediate, Middle School",
+    "parent_discipline_id": "n13"
+  },
+  {
+    "id": "n129",
+    "name": "Labor Relations",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n76",
+    "name": "Landscape Architecture",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n169",
+    "name": "Language and Literacy Education",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n365",
+    "name": "Law Librarianship",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n170",
+    "name": "Liberal Studies",
+    "parent_discipline_id": "n12"
+  },
+  {
+    "id": "n368",
+    "name": "Linguistics",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n263",
+    "name": "Lipids",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n86",
+    "name": "Literature in English, British Isles",
+    "parent_discipline_id": "n2"
+  },
+  {
+    "id": "n87",
+    "name": "Literature in English, North America",
+    "parent_discipline_id": "n2"
+  },
+  {
+    "id": "n88",
+    "name": "Literature in English, North America, Ethnic and",
+    "parent_discipline_id": "n2"
+  },
+  {
+    "id": "n327",
+    "name": "Longitudinal Data Analysis and Time Series",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n264",
+    "name": "Macromolecular Substances",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n282",
+    "name": "Male Urogenital Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n130",
+    "name": "Management Information Systems",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n131",
+    "name": "Management Sciences and Quantitative Methods",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n132",
+    "name": "Marketing",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n348",
+    "name": "Mass Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n320",
+    "name": "Mathematics",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n328",
+    "name": "Microarrays",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n380",
+    "name": "Military and",
+    "parent_discipline_id": "n60"
+  },
+  {
+    "id": "n104",
+    "name": "Modern Art and Architecture",
+    "parent_discipline_id": "n7"
+  },
+  {
+    "id": "n329",
+    "name": "Multivariate Analysis",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n283",
+    "name": "Musculoskeletal Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n287",
+    "name": "Natural Products Chemistry and",
+    "parent_discipline_id": "n37"
+  },
+  {
+    "id": "n313",
+    "name": "Natural Resource Economics",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n314",
+    "name": "Natural Resources and Conservation",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n315",
+    "name": "Natural Resources Management and Policy",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n284",
+    "name": "Neoplasms",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n285",
+    "name": "Nervous System Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n133",
+    "name": "Nonprofit Administration and Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n369",
+    "name": "Nonprofit Studies",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n265",
+    "name": "Nucleic Acids, Nucleotides, and Nucleosides",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n286",
+    "name": "Nutritional and Metabolic Diseases",
+    "parent_discipline_id": "n36"
+  },
+  {
+    "id": "n321",
+    "name": "Oceanography and Atmospheric Sciences and Meteorology",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n316",
+    "name": "Oil, Gas, and Energy",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n190",
+    "name": "Operational",
+    "parent_discipline_id": "n19"
+  },
+  {
+    "id": "n134",
+    "name": "Operations and Supply Chain Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n266",
+    "name": "Organic Chemicals",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n370",
+    "name": "Organization Development",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n135",
+    "name": "Organizational Behavior and Theory",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n349",
+    "name": "Organizational Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n304",
+    "name": "Other Applied Mathematics",
+    "parent_discipline_id": "n45"
+  },
+  {
+    "id": "n78",
+    "name": "Other Architecture",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n307",
+    "name": "Other Astrophysics and Astronomy",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n269",
+    "name": "Other Chemicals and Drugs",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n355",
+    "name": "Other Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n177",
+    "name": "Other Education",
+    "parent_discipline_id": "n16"
+  },
+  {
+    "id": "n154",
+    "name": "Other Educational Administration",
+    "parent_discipline_id": "n11"
+  },
+  {
+    "id": "n196",
+    "name": "Other Engineering",
+    "parent_discipline_id": "n21"
+  },
+  {
+    "id": "n89",
+    "name": "Other English Language and Literature",
+    "parent_discipline_id": "n3"
+  },
+  {
+    "id": "n319",
+    "name": "Other Environmental Sciences",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n93",
+    "name": "Other Feminist, Gender, and Sexuality",
+    "parent_discipline_id": "n4"
+  },
+  {
+    "id": "n98",
+    "name": "Other French and Francophone",
+    "parent_discipline_id": "n5"
+  },
+  {
+    "id": "n106",
+    "name": "Other History of Art, Architecture,",
+    "parent_discipline_id": "n7"
+  },
+  {
+    "id": "n300",
+    "name": "Other Medicine and Health Sciences",
+    "parent_discipline_id": "n43"
+  },
+  {
+    "id": "n192",
+    "name": "Other Operations",
+    "parent_discipline_id": "n20"
+  },
+  {
+    "id": "n253",
+    "name": "Other Pharmacology, Toxicology and",
+    "parent_discipline_id": "n25"
+  },
+  {
+    "id": "n291",
+    "name": "Other Pharmacy and",
+    "parent_discipline_id": "n40"
+  },
+  {
+    "id": "n337",
+    "name": "Other Physical Sciences and Mathematics",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n393",
+    "name": "Other Public",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n294",
+    "name": "Other Rehabilitation and Therapy",
+    "parent_discipline_id": "n42"
+  },
+  {
+    "id": "n336",
+    "name": "Other Statistics and Probability",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n176",
+    "name": "Other Teacher Education and Professional",
+    "parent_discipline_id": "n15"
+  },
+  {
+    "id": "n299",
+    "name": "Other Veterinary Medicine",
+    "parent_discipline_id": "n43"
+  },
+  {
+    "id": "n302",
+    "name": "Partial Differential Equations",
+    "parent_discipline_id": "n45"
+  },
+  {
+    "id": "n381",
+    "name": "Peace and Conflict",
+    "parent_discipline_id": "n61"
+  },
+  {
+    "id": "n267",
+    "name": "Pharmaceutical Preparations",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n288",
+    "name": "Pharmaceutics and Drug Design",
+    "parent_discipline_id": "n38"
+  },
+  {
+    "id": "n289",
+    "name": "Pharmacoeconomics and",
+    "parent_discipline_id": "n38"
+  },
+  {
+    "id": "n251",
+    "name": "Pharmacology",
+    "parent_discipline_id": "n25"
+  },
+  {
+    "id": "n290",
+    "name": "Pharmacy Administration, Policy",
+    "parent_discipline_id": "n39"
+  },
+  {
+    "id": "n324",
+    "name": "Physics",
+    "parent_discipline_id": "n51"
+  },
+  {
+    "id": "n254",
+    "name": "Physiology",
+    "parent_discipline_id": "n26"
+  },
+  {
+    "id": "n255",
+    "name": "Plant Sciences",
+    "parent_discipline_id": "n26"
+  },
+  {
+    "id": "n382",
+    "name": "Policy Design,",
+    "parent_discipline_id": "n4"
+  },
+  {
+    "id": "n371",
+    "name": "Political Science",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n268",
+    "name": "Polycyclic Compounds",
+    "parent_discipline_id": "n35"
+  },
+  {
+    "id": "n136",
+    "name": "Portfolio and Security Analysis",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n174",
+    "name": "Pre-Elementary, Early Childhood,",
+    "parent_discipline_id": "n14"
+  },
+  {
+    "id": "n330",
+    "name": "Probability",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n292",
+    "name": "Psychiatry and Psychology",
+    "parent_discipline_id": "n41"
+  },
+  {
+    "id": "n383",
+    "name": "Public",
+    "parent_discipline_id": "n62"
+  },
+  {
+    "id": "n384",
+    "name": "Public Affairs",
+    "parent_discipline_id": "n63"
+  },
+  {
+    "id": "n385",
+    "name": "Public Policy",
+    "parent_discipline_id": "n63"
+  },
+  {
+    "id": "n350",
+    "name": "Public Relations and Advertising",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n351",
+    "name": "Publishing",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n399",
+    "name": "Race and Ethnicity",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n137",
+    "name": "Real Estate",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n138",
+    "name": "Recreation Business",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n386",
+    "name": "Recreation, Parks",
+    "parent_discipline_id": "n63"
+  },
+  {
+    "id": "n400",
+    "name": "Regional Sociology",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n193",
+    "name": "Risk Analysis",
+    "parent_discipline_id": "n21"
+  },
+  {
+    "id": "n401",
+    "name": "Rural Sociology",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n139",
+    "name": "Sales and Merchandising",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n366",
+    "name": "Scholarly Communication",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n367",
+    "name": "Scholarly Publishing",
+    "parent_discipline_id": "n56"
+  },
+  {
+    "id": "n387",
+    "name": "Science and",
+    "parent_discipline_id": "n64"
+  },
+  {
+    "id": "n394",
+    "name": "Science and Technology Studies",
+    "parent_discipline_id": "n66"
+  },
+  {
+    "id": "n175",
+    "name": "Secondary Education and Teaching",
+    "parent_discipline_id": "n15"
+  },
+  {
+    "id": "n402",
+    "name": "Service Learning",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n403",
+    "name": "Social Control, Law, Crime, and Deviance",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n352",
+    "name": "Social Influence and Political Communication",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n395",
+    "name": "Social Justice",
+    "parent_discipline_id": "n66"
+  },
+  {
+    "id": "n353",
+    "name": "Social Media",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n388",
+    "name": "Social Policy",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n404",
+    "name": "Social Psychology and Interaction",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n396",
+    "name": "Social Statistics",
+    "parent_discipline_id": "n66"
+  },
+  {
+    "id": "n389",
+    "name": "Social Welfare",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n397",
+    "name": "Social Work",
+    "parent_discipline_id": "n66"
+  },
+  {
+    "id": "n398",
+    "name": "Sociology",
+    "parent_discipline_id": "n66"
+  },
+  {
+    "id": "n405",
+    "name": "Sociology of Culture",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n406",
+    "name": "Sociology of Religion",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n152",
+    "name": "Special Education Administration",
+    "parent_discipline_id": "n11"
+  },
+  {
+    "id": "n303",
+    "name": "Special Functions",
+    "parent_discipline_id": "n45"
+  },
+  {
+    "id": "n354",
+    "name": "Speech and Rhetorical Studies",
+    "parent_discipline_id": "n54"
+  },
+  {
+    "id": "n140",
+    "name": "Sports Management",
+    "parent_discipline_id": "n9"
+  },
+  {
+    "id": "n295",
+    "name": "Sports Sciences",
+    "parent_discipline_id": "n42"
+  },
+  {
+    "id": "n331",
+    "name": "Statistical Methodology",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n332",
+    "name": "Statistical Models",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n333",
+    "name": "Statistical Theory",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n325",
+    "name": "Statistics and Probability",
+    "parent_discipline_id": "n51"
+  },
+  {
+    "id": "n334",
+    "name": "Survival Analysis",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n317",
+    "name": "Sustainability",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n191",
+    "name": "Systems Engineering",
+    "parent_discipline_id": "n20"
+  },
+  {
+    "id": "n194",
+    "name": "Systems Science",
+    "parent_discipline_id": "n21"
+  },
+  {
+    "id": "n108",
+    "name": "Technical and Professional Writing",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n109",
+    "name": "Television",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n390",
+    "name": "Terrorism Studies",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n195",
+    "name": "Textile Engineering",
+    "parent_discipline_id": "n21"
+  },
+  {
+    "id": "n306",
+    "name": "The Sun and the Solar System",
+    "parent_discipline_id": "n46"
+  },
+  {
+    "id": "n110",
+    "name": "Theatre and Performance Studies",
+    "parent_discipline_id": "n6"
+  },
+  {
+    "id": "n105",
+    "name": "Theory and Criticism",
+    "parent_discipline_id": "n7"
+  },
+  {
+    "id": "n407",
+    "name": "Theory, Knowledge and Science",
+    "parent_discipline_id": "n67"
+  },
+  {
+    "id": "n252",
+    "name": "Toxicology",
+    "parent_discipline_id": "n25"
+  },
+  {
+    "id": "n296",
+    "name": "Translational Medical Research",
+    "parent_discipline_id": "n42"
+  },
+  {
+    "id": "n391",
+    "name": "Transportation",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n153",
+    "name": "Urban Education",
+    "parent_discipline_id": "n11"
+  },
+  {
+    "id": "n392",
+    "name": "Urban Studies",
+    "parent_discipline_id": "n65"
+  },
+  {
+    "id": "n77",
+    "name": "Urban, Community and Regional Planning",
+    "parent_discipline_id": "n0"
+  },
+  {
+    "id": "n297",
+    "name": "Veterinary Medicine",
+    "parent_discipline_id": "n42"
+  },
+  {
+    "id": "n298",
+    "name": "Veterinary Toxicology and Pharmacology",
+    "parent_discipline_id": "n43"
+  },
+  {
+    "id": "n335",
+    "name": "Vital and Health Statistics",
+    "parent_discipline_id": "n52"
+  },
+  {
+    "id": "n178",
+    "name": "Vocational Education",
+    "parent_discipline_id": "n16"
+  },
+  {
+    "id": "n293",
+    "name": "Vocational Rehabilitation Counseling",
+    "parent_discipline_id": "n42"
+  },
+  {
+    "id": "n318",
+    "name": "Water Resource Management",
+    "parent_discipline_id": "n47"
+  },
+  {
+    "id": "n92",
+    "name": "Women's Studies",
+    "parent_discipline_id": "n4"
+  }
+]

@@ -1,0 +1,1757 @@
+[
+  {
+    "id": "n482",
+    "name": "Accessibility",
+    "parent_subdiscipline_id": "n147"
+  },
+  {
+    "id": "n469",
+    "name": "Acting",
+    "parent_subdiscipline_id": "n110"
+  },
+  {
+    "id": "n484",
+    "name": "Adult and Continuing Education Administration",
+    "parent_subdiscipline_id": "n150"
+  },
+  {
+    "id": "n489",
+    "name": "Aerodynamics and Fluid Mechanics",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n490",
+    "name": "Aeronautical Vehicles",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n439",
+    "name": "African History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n542",
+    "name": "Agricultural Economics",
+    "parent_subdiscipline_id": "n245"
+  },
+  {
+    "id": "n543",
+    "name": "Agricultural Education",
+    "parent_subdiscipline_id": "n245"
+  },
+  {
+    "id": "n568",
+    "name": "Agricultural Science",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n569",
+    "name": "Agronomy and Crop Sciences",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n664",
+    "name": "Algebra",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n665",
+    "name": "Algebraic Geometry",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n465",
+    "name": "American Art and Architecture",
+    "parent_subdiscipline_id": "n101"
+  },
+  {
+    "id": "n409",
+    "name": "American Film Studies",
+    "parent_subdiscipline_id": "n81"
+  },
+  {
+    "id": "n410",
+    "name": "American Literature",
+    "parent_subdiscipline_id": "n81"
+  },
+  {
+    "id": "n411",
+    "name": "American Material Culture",
+    "parent_subdiscipline_id": "n81"
+  },
+  {
+    "id": "n738",
+    "name": "American Politics",
+    "parent_subdiscipline_id": "n371"
+  },
+  {
+    "id": "n412",
+    "name": "American Popular Culture",
+    "parent_subdiscipline_id": "n81"
+  },
+  {
+    "id": "n596",
+    "name": "Amino Acids, Peptides, and Proteins",
+    "parent_subdiscipline_id": "n261"
+  },
+  {
+    "id": "n666",
+    "name": "Analysis",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n637",
+    "name": "Analytical Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n466",
+    "name": "Ancient, Medieval, Renaissance and",
+    "parent_subdiscipline_id": "n101"
+  },
+  {
+    "id": "n613",
+    "name": "Animal Diseases",
+    "parent_subdiscipline_id": "n273"
+  },
+  {
+    "id": "n579",
+    "name": "Animal Structures",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n724",
+    "name": "Anthropological Linguistics and Sociolinguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n544",
+    "name": "Apiculture",
+    "parent_subdiscipline_id": "n245"
+  },
+  {
+    "id": "n725",
+    "name": "Applied Linguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n687",
+    "name": "Applied Statistics",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n547",
+    "name": "Aquaculture and Fisheries",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n694",
+    "name": "Archaeological Anthropology",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n414",
+    "name": "Art and Materials Conservation",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n648",
+    "name": "Artificial Intelligence and Robotics",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n440",
+    "name": "Asian History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n491",
+    "name": "Astrodynamics",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n675",
+    "name": "Atomic, Molecular and Optical Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n502",
+    "name": "Aviation and Space Education",
+    "parent_subdiscipline_id": "n181"
+  },
+  {
+    "id": "n503",
+    "name": "Aviation Safety and Security",
+    "parent_subdiscipline_id": "n181"
+  },
+  {
+    "id": "n614",
+    "name": "Bacterial Infections and Mycoses",
+    "parent_subdiscipline_id": "n273"
+  },
+  {
+    "id": "n548",
+    "name": "Beef Science",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n617",
+    "name": "Behavior and Behavior Mechanisms",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n618",
+    "name": "Behavioral Disciplines and Activities",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n701",
+    "name": "Behavioral Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n475",
+    "name": "Benefits and Compensation",
+    "parent_subdiscipline_id": "n126"
+  },
+  {
+    "id": "n508",
+    "name": "Biochemical and Biomolecular Engineering",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n556",
+    "name": "Biochemistry",
+    "parent_subdiscipline_id": "n247"
+  },
+  {
+    "id": "n506",
+    "name": "Bioelectrical and Neuroengineering",
+    "parent_subdiscipline_id": "n182"
+  },
+  {
+    "id": "n659",
+    "name": "Biogeochemistry",
+    "parent_subdiscipline_id": "n311"
+  },
+  {
+    "id": "n507",
+    "name": "Bioimaging and Biomedical Optics",
+    "parent_subdiscipline_id": "n182"
+  },
+  {
+    "id": "n676",
+    "name": "Biological and Chemical Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n695",
+    "name": "Biological and Physical Anthropology",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n597",
+    "name": "Biological Factors",
+    "parent_subdiscipline_id": "n261"
+  },
+  {
+    "id": "n533",
+    "name": "Biomedical",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n598",
+    "name": "Biomedical and Dental Materials",
+    "parent_subdiscipline_id": "n261"
+  },
+  {
+    "id": "n688",
+    "name": "Biometry",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n557",
+    "name": "Biophysics",
+    "parent_subdiscipline_id": "n247"
+  },
+  {
+    "id": "n545",
+    "name": "Biosecurity",
+    "parent_subdiscipline_id": "n245"
+  },
+  {
+    "id": "n689",
+    "name": "Biostatistics",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n580",
+    "name": "Body Regions",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n415",
+    "name": "Book and Paper",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n570",
+    "name": "Botany",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n571",
+    "name": "Bryology",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n441",
+    "name": "Canadian History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n599",
+    "name": "Carbohydrates",
+    "parent_subdiscipline_id": "n261"
+  },
+  {
+    "id": "n615",
+    "name": "Cardiovascular Diseases",
+    "parent_subdiscipline_id": "n273"
+  },
+  {
+    "id": "n581",
+    "name": "Cardiovascular System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n509",
+    "name": "Catalysis and Reaction Engineering",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n690",
+    "name": "Categorical Data Analysis",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n582",
+    "name": "Cells",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n562",
+    "name": "Cellular and Molecular Physiology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n416",
+    "name": "Ceramic Arts",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n742",
+    "name": "Civic and Community Engagement",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n518",
+    "name": "Civil Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n691",
+    "name": "Clinical Trials",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n478",
+    "name": "Collective Bargaining",
+    "parent_subdiscipline_id": "n129"
+  },
+  {
+    "id": "n485",
+    "name": "Community College Education Administration",
+    "parent_subdiscipline_id": "n150"
+  },
+  {
+    "id": "n743",
+    "name": "Community-Based Learning",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n744",
+    "name": "Community-Based Research",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n563",
+    "name": "Comparative and Evolutionary Physiology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n726",
+    "name": "Comparative and Historical Linguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n623",
+    "name": "Comparative and Laboratory Animal Medicine",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n739",
+    "name": "Comparative Politics",
+    "parent_subdiscipline_id": "n371"
+  },
+  {
+    "id": "n510",
+    "name": "Complex Fluids",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n638",
+    "name": "Computational Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n727",
+    "name": "Computational Linguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n526",
+    "name": "Computer and Systems Architecture",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n677",
+    "name": "Condensed Matter Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n616",
+    "name": "Congenital, Hereditary, and Neonatal Diseases and",
+    "parent_subdiscipline_id": "n273"
+  },
+  {
+    "id": "n519",
+    "name": "Construction Engineering and Management",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n481",
+    "name": "Contemplative Education",
+    "parent_subdiscipline_id": "n145"
+  },
+  {
+    "id": "n534",
+    "name": "Controls and Control Theory",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n660",
+    "name": "Cosmochemistry",
+    "parent_subdiscipline_id": "n311"
+  },
+  {
+    "id": "n632",
+    "name": "Cosmology, Relativity, and Gravity",
+    "parent_subdiscipline_id": "n305"
+  },
+  {
+    "id": "n700",
+    "name": "Counselor Education",
+    "parent_subdiscipline_id": "n356"
+  },
+  {
+    "id": "n745",
+    "name": "Criminology",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n442",
+    "name": "Cultural History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n549",
+    "name": "Dairy Science",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n470",
+    "name": "Dance",
+    "parent_subdiscipline_id": "n110"
+  },
+  {
+    "id": "n619",
+    "name": "Dance Movement Therapy",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n527",
+    "name": "Data Storage Systems",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n650",
+    "name": "Databases and Information Systems",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n746",
+    "name": "Demography, Population, and Ecology",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n602",
+    "name": "Dental Hygiene",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n603",
+    "name": "Dental Materials",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n604",
+    "name": "Dental Public Health and Education",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n692",
+    "name": "Design of Experiments and Sample",
+    "parent_subdiscipline_id": "n325"
+  },
+  {
+    "id": "n583",
+    "name": "Digestive System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n528",
+    "name": "Digital Circuits",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n529",
+    "name": "Digital Communications and Networking",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n443",
+    "name": "Diplomatic History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n728",
+    "name": "Discourse and Text Linguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n667",
+    "name": "Discrete Mathematics and Combinatorics",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n747",
+    "name": "Domestic and Intimate Partner Violence",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n668",
+    "name": "Dynamical Systems",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n702",
+    "name": "Econometrics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n703",
+    "name": "Economic History",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n704",
+    "name": "Economic Theory",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n748",
+    "name": "Educational Sociology",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n535",
+    "name": "Electrical and Electronics",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n536",
+    "name": "Electromagnetics and Photonics",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n537",
+    "name": "Electronic Devices and Semiconductor Manufacturing",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n486",
+    "name": "Elementary and Middle and Secondary",
+    "parent_subdiscipline_id": "n150"
+  },
+  {
+    "id": "n678",
+    "name": "Elementary Particles and Fields and String Theory",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n584",
+    "name": "Embryonic Structures",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n585",
+    "name": "Endocrine System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n564",
+    "name": "Endocrinology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n605",
+    "name": "Endodontics and Endodontology",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n679",
+    "name": "Engineering Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n639",
+    "name": "Environmental Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n520",
+    "name": "Environmental Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n444",
+    "name": "European History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n565",
+    "name": "Exercise Physiology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n633",
+    "name": "External Galaxies",
+    "parent_subdiscipline_id": "n305"
+  },
+  {
+    "id": "n749",
+    "name": "Family, Life Course, and Society",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n417",
+    "name": "Fashion Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n418",
+    "name": "Fiber, Textile, and Weaving Arts",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n432",
+    "name": "Film Production",
+    "parent_subdiscipline_id": "n94"
+  },
+  {
+    "id": "n705",
+    "name": "Finance",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n729",
+    "name": "First and Second Language Acquisition",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n680",
+    "name": "Fluid Dynamics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n586",
+    "name": "Fluids and Secretions",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n696",
+    "name": "Folklore",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n473",
+    "name": "Food and Beverage Management",
+    "parent_subdiscipline_id": "n125"
+  },
+  {
+    "id": "n693",
+    "name": "Food Security",
+    "parent_subdiscipline_id": "n338"
+  },
+  {
+    "id": "n572",
+    "name": "Fruit Science",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n419",
+    "name": "Furniture Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n420",
+    "name": "Game Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n474",
+    "name": "Gaming and Casino Operations Management",
+    "parent_subdiscipline_id": "n125"
+  },
+  {
+    "id": "n750",
+    "name": "Gender and Sexuality",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n483",
+    "name": "Gender Equity in Education",
+    "parent_subdiscipline_id": "n147"
+  },
+  {
+    "id": "n445",
+    "name": "Genealogy",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n661",
+    "name": "Geochemistry",
+    "parent_subdiscipline_id": "n311"
+  },
+  {
+    "id": "n717",
+    "name": "Geographic Information Sciences",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n662",
+    "name": "Geology",
+    "parent_subdiscipline_id": "n311"
+  },
+  {
+    "id": "n669",
+    "name": "Geometry and Topology",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n663",
+    "name": "Geomorphology",
+    "parent_subdiscipline_id": "n311"
+  },
+  {
+    "id": "n521",
+    "name": "Geotechnical Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n436",
+    "name": "German Linguistics",
+    "parent_subdiscipline_id": "n99"
+  },
+  {
+    "id": "n437",
+    "name": "German Literature",
+    "parent_subdiscipline_id": "n99"
+  },
+  {
+    "id": "n751",
+    "name": "Gerontology",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n421",
+    "name": "Glass Arts",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n422",
+    "name": "Graphic Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n651",
+    "name": "Graphics and Human Computer Interfaces",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n706",
+    "name": "Growth and Development",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n530",
+    "name": "Hardware Systems",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n670",
+    "name": "Harmonic Analysis and Representation",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n707",
+    "name": "Health Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n587",
+    "name": "Hemic and Immune Systems",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n408",
+    "name": "Hip Hop Studies",
+    "parent_subdiscipline_id": "n80"
+  },
+  {
+    "id": "n446",
+    "name": "History of Gender",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n448",
+    "name": "History of Religion",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n449",
+    "name": "History of Science, Technology, and Medicine",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n447",
+    "name": "History of the Pacific Islands",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n450",
+    "name": "Holocaust and Genocide Studies",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n578",
+    "name": "Homeopathy",
+    "parent_subdiscipline_id": "n256"
+  },
+  {
+    "id": "n573",
+    "name": "Horticulture",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n752",
+    "name": "Human Ecology",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n718",
+    "name": "Human Geography",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n522",
+    "name": "Hydraulic Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n423",
+    "name": "Illustration",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n708",
+    "name": "Income Distribution",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n424",
+    "name": "Industrial and Product Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n709",
+    "name": "Industrial Organization",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n753",
+    "name": "Inequality and Stratification",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n649",
+    "name": "Information Security",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n640",
+    "name": "Inorganic Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n634",
+    "name": "Instrumentation",
+    "parent_subdiscipline_id": "n305"
+  },
+  {
+    "id": "n561",
+    "name": "Integrative Biology",
+    "parent_subdiscipline_id": "n250"
+  },
+  {
+    "id": "n588",
+    "name": "Integumentary System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n451",
+    "name": "Intellectual History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n425",
+    "name": "Interactive Arts",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n426",
+    "name": "Interdisciplinary Arts and Media",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n427",
+    "name": "Interior Design",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n479",
+    "name": "International and Comparative Labor Relations",
+    "parent_subdiscipline_id": "n129"
+  },
+  {
+    "id": "n710",
+    "name": "International Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n740",
+    "name": "International Relations",
+    "parent_subdiscipline_id": "n371"
+  },
+  {
+    "id": "n452",
+    "name": "Islamic World and Near East History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n467",
+    "name": "Italian Linguistics",
+    "parent_subdiscipline_id": "n107"
+  },
+  {
+    "id": "n468",
+    "name": "Italian Literature",
+    "parent_subdiscipline_id": "n107"
+  },
+  {
+    "id": "n711",
+    "name": "Labor Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n453",
+    "name": "Labor History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n730",
+    "name": "Language Description and Documentation",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n624",
+    "name": "Large or Food Animal and Equine Medicine",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n454",
+    "name": "Latin American History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n472",
+    "name": "Leadership",
+    "parent_subdiscipline_id": "n115"
+  },
+  {
+    "id": "n455",
+    "name": "Legal",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n431",
+    "name": "Lesbian, Gay, Bisexual, and Transgender",
+    "parent_subdiscipline_id": "n91"
+  },
+  {
+    "id": "n697",
+    "name": "Linguistic Anthropology",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n671",
+    "name": "Logic and Foundations",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n712",
+    "name": "Macroeconomics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n504",
+    "name": "Maintenance Technology",
+    "parent_subdiscipline_id": "n181"
+  },
+  {
+    "id": "n505",
+    "name": "Management and Operations",
+    "parent_subdiscipline_id": "n181"
+  },
+  {
+    "id": "n641",
+    "name": "Materials Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n550",
+    "name": "Meat Science",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n642",
+    "name": "Medicinal-Pharmaceutical Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n754",
+    "name": "Medicine and Health",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n456",
+    "name": "Medieval History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n511",
+    "name": "Membrane Science",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n620",
+    "name": "Mental Disorders",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n428",
+    "name": "Metal and Jewelry Arts",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n755",
+    "name": "Migration Studies",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n457",
+    "name": "Military History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n500",
+    "name": "Military Vehicles",
+    "parent_subdiscipline_id": "n180"
+  },
+  {
+    "id": "n741",
+    "name": "Models and Methods",
+    "parent_subdiscipline_id": "n371"
+  },
+  {
+    "id": "n558",
+    "name": "Molecular Biology",
+    "parent_subdiscipline_id": "n247"
+  },
+  {
+    "id": "n731",
+    "name": "Morphology",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n492",
+    "name": "Multi-Vehicle Systems and Air Traffic Control",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n589",
+    "name": "Musculoskeletal System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n471",
+    "name": "Music Business",
+    "parent_subdiscipline_id": "n114"
+  },
+  {
+    "id": "n538",
+    "name": "Nanotechnology Fabrication",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n719",
+    "name": "Nature and Society Relations",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n493",
+    "name": "Navigation, Guidance, Control and Dynamics",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n501",
+    "name": "Navigation, Guidance, Control, and Dynamics",
+    "parent_subdiscipline_id": "n180"
+  },
+  {
+    "id": "n590",
+    "name": "Nervous System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n681",
+    "name": "Nuclear",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n672",
+    "name": "Number Theory",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n652",
+    "name": "Numerical Analysis and Scientific Computing",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n682",
+    "name": "Optics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n606",
+    "name": "Oral and Maxillofacial Surgery",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n607",
+    "name": "Oral Biology and Oral Pathology",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n458",
+    "name": "Oral History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n643",
+    "name": "Organic Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n551",
+    "name": "Ornithology",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n608",
+    "name": "Orthodontics and Orthodontology",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n653",
+    "name": "OS and Networks",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n499",
+    "name": "Other Aerospace Engineering",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n413",
+    "name": "Other American Studies",
+    "parent_subdiscipline_id": "n81"
+  },
+  {
+    "id": "n555",
+    "name": "Other Animal Sciences",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n699",
+    "name": "Other Anthropology",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n560",
+    "name": "Other Biochemistry, Biophysics, and",
+    "parent_subdiscipline_id": "n247"
+  },
+  {
+    "id": "n517",
+    "name": "Other Chemical Engineering",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n647",
+    "name": "Other Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n525",
+    "name": "Other Civil and Environmental Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n532",
+    "name": "Other Computer Engineering",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n658",
+    "name": "Other Computer Sciences",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n612",
+    "name": "Other Dentistry",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n716",
+    "name": "Other Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n435",
+    "name": "Other Film and Media Studies",
+    "parent_subdiscipline_id": "n94"
+  },
+  {
+    "id": "n723",
+    "name": "Other Geography",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n438",
+    "name": "Other German Language and Literature",
+    "parent_subdiscipline_id": "n99"
+  },
+  {
+    "id": "n464",
+    "name": "Other History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n737",
+    "name": "Other Linguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n674",
+    "name": "Other Mathematics",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n686",
+    "name": "Other Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n567",
+    "name": "Other Physiology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n622",
+    "name": "Other Psychiatry and Psychology",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n429",
+    "name": "Painting",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n609",
+    "name": "Pediatric Dentistry and Pedodontics",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n476",
+    "name": "Performance Management",
+    "parent_subdiscipline_id": "n126"
+  },
+  {
+    "id": "n610",
+    "name": "Periodontics and Periodontology",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n512",
+    "name": "Petroleum Engineering",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n732",
+    "name": "Phonetics and Phonology",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n720",
+    "name": "Physical and Environmental Geography",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n644",
+    "name": "Physical Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n635",
+    "name": "Physical Processes",
+    "parent_subdiscipline_id": "n305"
+  },
+  {
+    "id": "n756",
+    "name": "Place and Environment",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n574",
+    "name": "Plant Biology",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n575",
+    "name": "Plant Breeding and Genetics",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n576",
+    "name": "Plant Pathology",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n683",
+    "name": "Plasma and Beam Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n713",
+    "name": "Political Economy",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n459",
+    "name": "Political History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n757",
+    "name": "Politics and Social Change",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n645",
+    "name": "Polymer Chemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n513",
+    "name": "Polymer Science",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n552",
+    "name": "Poultry or Avian Science",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n539",
+    "name": "Power and Energy",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n430",
+    "name": "Printmaking",
+    "parent_subdiscipline_id": "n85"
+  },
+  {
+    "id": "n514",
+    "name": "Process Control and Systems",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n654",
+    "name": "Programming Languages and Compilers",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n494",
+    "name": "Propulsion and Power",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n611",
+    "name": "Prosthodontics and Prosthodontology",
+    "parent_subdiscipline_id": "n271"
+  },
+  {
+    "id": "n733",
+    "name": "Psycholinguistics and Neurolinguistics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n621",
+    "name": "Psychological Phenomena and Processes",
+    "parent_subdiscipline_id": "n292"
+  },
+  {
+    "id": "n714",
+    "name": "Public Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n460",
+    "name": "Public History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n758",
+    "name": "Quantitative, Qualitative, Comparative, and Historical",
+    "parent_subdiscipline_id": "n398"
+  },
+  {
+    "id": "n684",
+    "name": "Quantum Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n646",
+    "name": "Radiochemistry",
+    "parent_subdiscipline_id": "n308"
+  },
+  {
+    "id": "n715",
+    "name": "Regional Economics",
+    "parent_subdiscipline_id": "n359"
+  },
+  {
+    "id": "n721",
+    "name": "Remote Sensing",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n591",
+    "name": "Respiratory System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n531",
+    "name": "Robotics",
+    "parent_subdiscipline_id": "n187"
+  },
+  {
+    "id": "n487",
+    "name": "Scholarship of Teaching and Learning",
+    "parent_subdiscipline_id": "n164"
+  },
+  {
+    "id": "n433",
+    "name": "Screenwriting",
+    "parent_subdiscipline_id": "n94"
+  },
+  {
+    "id": "n734",
+    "name": "Semantics and Pragmatics",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n592",
+    "name": "Sense Organs",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n673",
+    "name": "Set Theory",
+    "parent_subdiscipline_id": "n320"
+  },
+  {
+    "id": "n553",
+    "name": "Sheep and Goat Science",
+    "parent_subdiscipline_id": "n246"
+  },
+  {
+    "id": "n540",
+    "name": "Signal Processing",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n625",
+    "name": "Small or Companion Animal Medicine",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n698",
+    "name": "Social and Cultural Anthropology",
+    "parent_subdiscipline_id": "n340"
+  },
+  {
+    "id": "n461",
+    "name": "Social History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n655",
+    "name": "Software Engineering",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n495",
+    "name": "Space Habitation and Life Support",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n496",
+    "name": "Space Vehicles",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n722",
+    "name": "Spatial Science",
+    "parent_subdiscipline_id": "n362"
+  },
+  {
+    "id": "n600",
+    "name": "Speech and Hearing Science",
+    "parent_subdiscipline_id": "n270"
+  },
+  {
+    "id": "n601",
+    "name": "Speech Pathology and Audiology",
+    "parent_subdiscipline_id": "n270"
+  },
+  {
+    "id": "n636",
+    "name": "Stars, Interstellar Medium and the",
+    "parent_subdiscipline_id": "n305"
+  },
+  {
+    "id": "n685",
+    "name": "Statistical, Nonlinear, and Soft Matter Physics",
+    "parent_subdiscipline_id": "n324"
+  },
+  {
+    "id": "n593",
+    "name": "Stomatognathic System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n559",
+    "name": "Structural Biology",
+    "parent_subdiscipline_id": "n247"
+  },
+  {
+    "id": "n523",
+    "name": "Structural Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n497",
+    "name": "Structures and Materials",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n735",
+    "name": "Syntax",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n541",
+    "name": "Systems and Communications",
+    "parent_subdiscipline_id": "n188"
+  },
+  {
+    "id": "n566",
+    "name": "Systems and Integrative Physiology",
+    "parent_subdiscipline_id": "n254"
+  },
+  {
+    "id": "n656",
+    "name": "Systems Architecture",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n498",
+    "name": "Systems Engineering and Multidisciplinary Design Optimization",
+    "parent_subdiscipline_id": "n179"
+  },
+  {
+    "id": "n657",
+    "name": "Theory and Algorithms",
+    "parent_subdiscipline_id": "n309"
+  },
+  {
+    "id": "n515",
+    "name": "Thermodynamics",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n594",
+    "name": "Tissues",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n477",
+    "name": "Training and Development",
+    "parent_subdiscipline_id": "n126"
+  },
+  {
+    "id": "n516",
+    "name": "Transport Phenomena",
+    "parent_subdiscipline_id": "n184"
+  },
+  {
+    "id": "n524",
+    "name": "Transportation Engineering",
+    "parent_subdiscipline_id": "n185"
+  },
+  {
+    "id": "n736",
+    "name": "Typological Linguistics and Linguistic Diversity",
+    "parent_subdiscipline_id": "n368"
+  },
+  {
+    "id": "n480",
+    "name": "Unions",
+    "parent_subdiscipline_id": "n129"
+  },
+  {
+    "id": "n462",
+    "name": "United States History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n488",
+    "name": "University Extension",
+    "parent_subdiscipline_id": "n164"
+  },
+  {
+    "id": "n595",
+    "name": "Urogenital System",
+    "parent_subdiscipline_id": "n258"
+  },
+  {
+    "id": "n626",
+    "name": "Veterinary Anatomy",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n627",
+    "name": "Veterinary Infectious Diseases",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n628",
+    "name": "Veterinary Microbiology and Immunobiology",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n629",
+    "name": "Veterinary Pathology and Pathobiology",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n630",
+    "name": "Veterinary Physiology",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n631",
+    "name": "Veterinary Preventive Medicine, Epidemiology, and",
+    "parent_subdiscipline_id": "n297"
+  },
+  {
+    "id": "n434",
+    "name": "Visual Studies",
+    "parent_subdiscipline_id": "n94"
+  },
+  {
+    "id": "n546",
+    "name": "Viticulture and Oenology",
+    "parent_subdiscipline_id": "n245"
+  },
+  {
+    "id": "n577",
+    "name": "Weed Science",
+    "parent_subdiscipline_id": "n255"
+  },
+  {
+    "id": "n463",
+    "name": "Women's History",
+    "parent_subdiscipline_id": "n100"
+  },
+  {
+    "id": "n554",
+    "name": "Zoology",
+    "parent_subdiscipline_id": "n246"
+  }
+]
